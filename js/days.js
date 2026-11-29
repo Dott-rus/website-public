@@ -301,6 +301,14 @@
       return `<span class="day-game-insight day-game-beatsaber">${cover ? `<img src="${escapeHtml(cover)}" alt="" loading="lazy" decoding="async">` : ''}<span class="day-game-insight-body"><span class="day-game-title-row"><strong>${escapeHtml(title)}</strong>${summary ? `<small>${escapeHtml(summary)}</small>` : ''}</span><span class="day-game-section"><span class="day-game-section-label">BEATLEADER</span><span class="day-game-stat-grid">${stats || '<small class="day-game-muted">collecting telemetry</small>'}</span></span></span></span>`;
     }
 
+    if (item.provider === 'tetrio' || title === 'TETR.IO') {
+      const insights = item.insights && typeof item.insights === 'object' ? item.insights : {};
+      const stats = Object.entries(insights)
+        .filter(([, value]) => value !== null && value !== undefined && value !== '')
+        .map(([label, value]) => `<span class="day-game-stat"><small>${escapeHtml(label)}</small><b>${escapeHtml(value)}</b></span>`).join('');
+      return `<span class="day-game-insight day-game-tetrio">${cover ? `<img src="${escapeHtml(cover)}" alt="" loading="lazy" decoding="async">` : ''}<span class="day-game-insight-body"><span class="day-game-title-row"><strong>${escapeHtml(title)}</strong>${summary ? `<small>${escapeHtml(summary)}</small>` : ''}</span>${stats ? `<span class="day-game-section"><span class="day-game-section-label">PERSONAL BESTS</span><span class="day-game-stat-grid">${stats}</span></span>` : ''}</span></span>`;
+    }
+
     if (title === 'osu!') {
       const insights = item.insights && typeof item.insights === 'object' ? item.insights : {};
       const standardOrder = ['global rank', 'pp', 'best', 'PBs'];
