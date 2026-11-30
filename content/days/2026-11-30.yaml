@@ -1,0 +1,26 @@
+date: 2026-11-30
+bakedAt: 2026-11-30T21:02:17.136Z
+gaming:
+  - title: TETR.IO
+    cover: https://txt.osk.sh/branding/tetrio-boxart.png
+    provider: tetrio
+    supported: true
+    minutes: 2.7
+    plays: 0
+    insights:
+      40 LINES PB: 101.79s
+      BLITZ PB: 49,694
+watching: []
+podcasts: []
+anki: null
+music:
+  plays: 49
+  tracks: 49
+  artists: 47
+  streaks: []
+code:
+  commits: 2
+  sources:
+    mira: 1
+    github: 1
+now: []
