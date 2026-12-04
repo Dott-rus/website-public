@@ -1,0 +1,36 @@
+date: 2026-12-04
+bakedAt: 2026-12-04T21:02:04.348Z
+gaming:
+  - title: TETR.IO
+    cover: https://txt.osk.sh/branding/tetrio-boxart.png
+    provider: tetrio
+    supported: true
+    minutes: 225.4
+    plays: 18
+    insights:
+      online wins: 3 / 18
+      40 LINES PB: 101.79s
+      BLITZ PB: 49,694
+      TETRA LEAGUE TR: "284.97"
+watching: []
+podcasts:
+  - title: 452. Жизнь без Steam Next Fest и другие новости индустрии
+    podcast: Как делают игры
+    cover: https://kdicast.com/wp-content/uploads/2022/07/itunes.png
+    minutes: 47.5
+    position: 2851
+    total: 6682
+    finished: false
+    events: 11
+anki: null
+music:
+  plays: 0
+  tracks: 0
+  artists: 0
+  streaks: []
+code:
+  commits: 3
+  sources:
+    mira: 1
+    github: 2
+now: []
