@@ -1,0 +1,82 @@
+date: 2026-12-07
+bakedAt: 2026-12-07T21:02:01.139Z
+gaming:
+  - title: Hot Dogs, Horseshoes & Hand Grenades 2
+    cover: https://images.igdb.com/igdb/image/upload/t_original/coc0y7.jpg
+    minutes: 25
+  - title: VRChat
+    cover: https://images.igdb.com/igdb/image/upload/t_original/cobuhu.jpg
+    minutes: 11
+  - title: "Blade & Sorcery: Nomad"
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co8zqz.jpg
+    minutes: 2
+  - title: Persona 5 Royal
+    cover: https://images.igdb.com/igdb/image/upload/t_original/coclf1.jpg
+    minutes: 1
+  - title: TETR.IO
+    cover: https://txt.osk.sh/branding/tetrio-boxart.png
+    provider: tetrio
+    supported: true
+    minutes: 5.8
+    plays: 0
+    insights:
+      40 LINES PB: 100.39s
+      BLITZ PB: 49,694
+      TETRA LEAGUE TR: "341.66"
+  - title: Lichess
+    cover: https://images.igdb.com/igdb/image/upload/t_cover_big/co85a6.webp
+    provider: lichess
+    supported: true
+    plays: 3
+    minutes: 9
+    insights:
+      W / L / D: 0 / 3 / 0
+      rapid rating Δ: "-11"
+      rapid last rating: 660
+      time controls: rapid 3
+    results:
+      - L
+      - L
+      - L
+    matches:
+      - id: otNqi8jf
+        url: https://lichess.org/otNqi8jf
+        result: loss
+        color: white
+        speed: rapid
+        rated: true
+        rating: 671
+        ratingDiff: null
+        opponent: MiyabiWithMelon
+      - id: Esxrt5Hj
+        url: https://lichess.org/Esxrt5Hj
+        result: loss
+        color: black
+        speed: rapid
+        rated: true
+        rating: 671
+        ratingDiff: null
+        opponent: MiyabiWithMelon
+      - id: GELwIGk3
+        url: https://lichess.org/GELwIGk3
+        result: loss
+        color: white
+        speed: rapid
+        rated: true
+        rating: 671
+        ratingDiff: -11
+        opponent: MiyabiWithMelon
+watching: []
+podcasts: []
+anki: null
+music:
+  plays: 32
+  tracks: 32
+  artists: 29
+  streaks: []
+code:
+  commits: 2
+  sources:
+    mira: 1
+    github: 1
+now: []
