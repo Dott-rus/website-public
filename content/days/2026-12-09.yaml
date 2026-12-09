@@ -1,0 +1,32 @@
+date: 2026-12-09
+bakedAt: 2026-12-09T21:02:45.884Z
+gaming:
+  - title: "Animal Crossing: New Leaf"
+    cover: https://www.themoviedb.org/assets/2/v4/glyphicons/basic/glyphicons-basic-38-picture-grey-c2ebdbb057f2a7614185931650f8cee23fa137b93812ccb132b9df511df1cfac.svg
+    minutes: 46
+  - title: "Phoenix Wright: Ace Attorney Trilogy"
+    cover: https://www.themoviedb.org/assets/2/v4/glyphicons/basic/glyphicons-basic-38-picture-grey-c2ebdbb057f2a7614185931650f8cee23fa137b93812ccb132b9df511df1cfac.svg
+    minutes: 11
+  - title: Tomodachi Life™
+    cover: https://www.themoviedb.org/assets/2/v4/glyphicons/basic/glyphicons-basic-38-picture-grey-c2ebdbb057f2a7614185931650f8cee23fa137b93812ccb132b9df511df1cfac.svg
+    minutes: 8
+  - title: Hot Dogs, Horseshoes & Hand Grenades 2
+    cover: https://images.igdb.com/igdb/image/upload/t_original/coc0y7.jpg
+    minutes: 1
+  - title: "Blade & Sorcery: Nomad"
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co8zqz.jpg
+    minutes: 1
+watching: []
+podcasts: []
+anki: null
+music:
+  plays: 9
+  tracks: 9
+  artists: 9
+  streaks: []
+code:
+  commits: 3
+  sources:
+    mira: 1
+    github: 2
+now: []
