@@ -1,0 +1,20 @@
+date: 2026-12-10
+bakedAt: 2026-12-10T21:03:13.567Z
+gaming:
+  - title: WarioWare™ Gold
+    cover: https://www.themoviedb.org/assets/2/v4/glyphicons/basic/glyphicons-basic-38-picture-grey-c2ebdbb057f2a7614185931650f8cee23fa137b93812ccb132b9df511df1cfac.svg
+    minutes: 32
+watching: []
+podcasts: []
+anki: null
+music:
+  plays: 28
+  tracks: 28
+  artists: 28
+  streaks: []
+code:
+  commits: 2
+  sources:
+    mira: 1
+    github: 1
+now: []
