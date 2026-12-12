@@ -1,0 +1,37 @@
+date: 2026-12-12
+bakedAt: 2026-12-12T21:03:05.664Z
+gaming:
+  - title: TETR.IO
+    cover: https://txt.osk.sh/branding/tetrio-boxart.png
+    provider: tetrio
+    supported: true
+    minutes: 16.8
+    plays: 1
+    insights:
+      online wins: 0 / 1
+      40 LINES PB: 100.39s
+      BLITZ PB: 49,694
+      TETRA LEAGUE TR: "341.66"
+watching:
+  - title: "The Amazing Digital Circus: Sideshow"
+    cover: https://image.tmdb.org/t/p/w500/2SvnGTsf9U1j8VwPD2wBYbpQPTw.jpg
+    kind: series
+    episodes: 1
+    watched:
+      - season: 1
+        episode: 1
+podcasts: []
+anki: null
+music:
+  plays: 0
+  tracks: 0
+  artists: 0
+  streaks: []
+code:
+  commits: 3
+  sources:
+    mira: 1
+    github: 2
+now: []
+warnings:
+  - "music: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
