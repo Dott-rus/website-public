@@ -277,7 +277,7 @@
   }
 
     function gameItem(item = {}) {
-    const hasInsights = item.supported === true || Number(item.played || 0) > 0 || Number(item.plays || 0) > 0 || (item.insights && typeof item.insights === 'object');
+    const hasInsights = item.supported === true || Number(item.plays || 0) > 0 || (item.insights && typeof item.insights === 'object');
     if (!hasInsights) {
       const achievements = Number(item.achievements || item.achievementsUnlocked || 0);
       const meta = [item.minutes ? `${Math.round(item.minutes)}m` : '', achievements ? `+${achievements} ach` : ''].filter(Boolean).join(' · ');
@@ -286,7 +286,7 @@
 
     const cover = coverOf(item);
     const title = item.title || '?';
-    const summary = [item.minutes ? `${Math.round(item.minutes)}m` : '', Number(item.played || item.plays || 0) > 0 ? `${Number(item.played || item.plays)} played` : ''].filter(Boolean).join(' · ');
+    const summary = [item.minutes ? `${Math.round(item.minutes)}m` : '', Number(item.plays || 0) > 0 ? `${Number(item.plays)} plays` : ''].filter(Boolean).join(' · ');
     if (title === 'Minecraft' && Array.isArray(item.hypixel?.modes) && item.hypixel.modes.length) {
       const allStats = Object.entries(item.insights || {}).filter(([, v]) => v !== null && v !== undefined && v !== '')
         .map(([label, value]) => `<span class="day-game-stat"><small>${escapeHtml(label)}</small><b>${escapeHtml(value)}</b></span>`).join('');
