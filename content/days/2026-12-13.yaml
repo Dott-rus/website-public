@@ -1,6 +1,10 @@
 date: 2026-12-13
-bakedAt: 2026-12-13T21:02:48.992Z
+bakedAt: 2026-12-13T23:25:46.914Z
 gaming:
+  - title: Celeste
+    minutes: 1.2
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/cob9dh.jpg
   - title: TETR.IO
     cover: https://txt.osk.sh/branding/tetrio-boxart.png
     provider: tetrio
