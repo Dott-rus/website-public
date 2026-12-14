@@ -1,5 +1,5 @@
 date: 2026-12-14
-bakedAt: 2026-12-14T21:02:55.037Z
+bakedAt: 2026-12-14T21:16:12.697Z
 gaming:
   - title: "The Legend of Zelda: Breath of the Wild"
     minutes: 176.9
@@ -17,10 +17,22 @@ gaming:
     minutes: 26.9
     played: 2
     cover: https://images.igdb.com/igdb/image/upload/t_original/co2255.jpg
+  - title: Undertale
+    minutes: 17
+    played: 3
+    cover: https://images.igdb.com/igdb/image/upload/t_original/cob1t2.jpg
   - title: Mario Kart 8 Deluxe
     minutes: 13.8
     played: 1
     cover: https://images.igdb.com/igdb/image/upload/t_original/co213p.jpg
+  - title: "Hollow Knight: Silksong"
+    minutes: 9.8
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/cobebu.jpg
+  - title: Pizza Tower
+    minutes: 7.4
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co5uu1.jpg
   - title: "#DRIVE Rally"
     minutes: 4.2
     played: 2
