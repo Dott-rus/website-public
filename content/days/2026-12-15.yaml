@@ -1,0 +1,33 @@
+date: 2026-12-15
+bakedAt: 2026-12-15T21:02:41.183Z
+gaming:
+  - title: "The Legend of Zelda: Breath of the Wild"
+    minutes: 202.5
+    played: 9
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co3p2d.jpg
+  - title: Super Smash Bros. Ultimate
+    minutes: 28.1
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co2255.jpg
+  - title: "Hollow Knight: Silksong"
+    minutes: 5.2
+    played: 2
+    cover: https://images.igdb.com/igdb/image/upload/t_original/cobebu.jpg
+  - title: 1-2-Switch
+    minutes: 5.2
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co21q3.jpg
+watching: []
+podcasts: []
+anki: null
+music:
+  plays: 0
+  tracks: 0
+  artists: 0
+  streaks: []
+code:
+  commits: 4
+  sources:
+    mira: 2
+    github: 2
+now: []
