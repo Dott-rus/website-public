@@ -1,0 +1,62 @@
+date: 2026-12-17
+bakedAt: 2026-12-17T21:03:02.818Z
+gaming:
+  - title: Minecraft
+    cover: https://images.igdb.com/igdb/image/upload/t_original/coa77e.jpg
+    minutes: 7
+  - title: "The Legend of Zelda: Breath of the Wild"
+    minutes: 83.5
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co3p2d.jpg
+  - title: "Animal Crossing: New Horizons"
+    minutes: 30.6
+    played: 2
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co3wls.jpg
+  - title: Mario Kart 8 Deluxe
+    minutes: 17.2
+    played: 2
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co213p.jpg
+  - title: Super Smash Bros. Ultimate
+    minutes: 13.2
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co2255.jpg
+  - title: Moonlight
+    minutes: 7.7
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/codv73.jpg
+watching:
+  - title: Девушки в последнем путешествии
+    cover: https://shikimori.one/system/animes/original/35838.jpg?1711973948
+    kind: anime
+    episodes: 2
+podcasts:
+  - title: 322. Как разработчикам игр работать с прессой
+    podcast: Как делают игры
+    cover: https://kdicast.com/wp-content/uploads/2022/07/itunes.png
+    minutes: 25.9
+    position: 1557
+    total: 7091
+    finished: false
+    events: 3
+anki: null
+music:
+  plays: 101
+  tracks: 93
+  artists: 68
+  streaks:
+    - kind: track
+      title: Sound Of You Laughing
+      artist: ThxSoMch
+      count: 3
+      cover: ""
+    - kind: track
+      title: CLUB SANDWICH
+      artist: Joey Valence & Brae
+      count: 3
+      cover: ""
+code:
+  commits: 11
+  sources:
+    mira: 8
+    github: 3
+now: []
