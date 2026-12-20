@@ -44,13 +44,13 @@ test('a browser is counted once and receives a cookie marker', async () => {
   const database = new FakeDatabase();
   const first = await readOrIncrementVisitors(new Request('https://example.com/api/site', {
     method: 'POST',
-    headers: { Origin: 'https://example.com', 'CF-Connecting-IP': '198.51.100.1' },
+    headers: { Origin: 'https://example.com', 'CF-Connecting-IP': '198.51.100.1', 'User-Agent': 'Mozilla/5.0 Firefox/157.0' },
   }), database, 'test-secret');
   const repeat = await readOrIncrementVisitors(new Request('https://example.com/api/site', {
     method: 'POST',
     headers: {
       Cookie: 'another=x; dott_visitor=v1',
-      Origin: 'https://example.com', 'CF-Connecting-IP': '198.51.100.1',
+      Origin: 'https://example.com', 'CF-Connecting-IP': '198.51.100.1', 'User-Agent': 'Mozilla/5.0 Firefox/157.0',
     },
   }), database, 'test-secret');
 
