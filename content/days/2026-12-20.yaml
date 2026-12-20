@@ -1,0 +1,32 @@
+date: 2026-12-20
+bakedAt: 2026-12-20T21:03:07.998Z
+gaming:
+  - title: Bomb Rush Cyberfunk
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co6ya8.jpg
+    minutes: 25
+  - title: "Tomodachi Life: Living the Dream"
+    minutes: 63.4
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/cobdqd.jpg
+  - title: SUPER MARIO ODYSSEY
+    minutes: 41.5
+    played: 2
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co1mxf.jpg
+  - title: "Animal Crossing: New Horizons"
+    minutes: 40
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co3wls.jpg
+watching: []
+podcasts: []
+anki: null
+music:
+  plays: 4
+  tracks: 4
+  artists: 4
+  streaks: []
+code:
+  commits: 4
+  sources:
+    mira: 2
+    github: 2
+now: []
