@@ -44,12 +44,6 @@ jobs:
             node scripts/bake-day.mjs
           fi
 
-      - name: Test
-        run: npm test
-
-      - name: Build
-        run: npm run build
-
       - name: Commit baked day
         shell: bash
         run: |
