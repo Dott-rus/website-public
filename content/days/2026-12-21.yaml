@@ -1,0 +1,29 @@
+date: 2026-12-21
+bakedAt: 2026-12-21T21:03:07.251Z
+gaming:
+  - title: Cuphead
+    minutes: 7.8
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co62ao.jpg
+  - title: "Minecraft: Nintendo Switch Edition"
+    minutes: 1.3
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co92jh.jpg
+  - title: "The Legend of Zelda: Breath of the Wild"
+    minutes: 1
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co3p2d.jpg
+watching: []
+podcasts: []
+anki: null
+music:
+  plays: 94
+  tracks: 91
+  artists: 61
+  streaks: []
+code:
+  commits: 2
+  sources:
+    mira: 1
+    github: 1
+now: []
