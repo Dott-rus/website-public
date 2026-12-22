@@ -1,0 +1,21 @@
+date: 2026-12-22
+bakedAt: 2026-12-22T21:04:15.136Z
+gaming:
+  - title: "Animal Crossing: New Horizons"
+    minutes: 3.5
+    played: 0
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co3wls.jpg
+watching: []
+podcasts: []
+anki: null
+music:
+  plays: 27
+  tracks: 26
+  artists: 22
+  streaks: []
+code:
+  commits: 4
+  sources:
+    mira: 1
+    github: 3
+now: []
