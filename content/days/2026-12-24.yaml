@@ -1,0 +1,37 @@
+date: 2026-12-24
+bakedAt: 2026-12-24T21:04:09.682Z
+gaming:
+  - title: "Tomodachi Life: Living the Dream"
+    minutes: 31.8
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/cobdqd.jpg
+watching:
+  - title: "Jet Lag: The Game"
+    cover: https://image.tmdb.org/t/p/w500/9XhuLVDsLfNV6DUQXQhgf8uRWAD.jpg
+    kind: series
+    episodes: 2
+    watched:
+      - season: 20
+        episode: 1
+      - season: 20
+        episode: 2
+podcasts: []
+anki:
+  reviews: 17
+  cards: 12
+  newCards: 12
+  studySeconds: 357.589
+  again: 8
+  source: anki
+  lastSyncedAt: 2026-12-24T21:01:42.776121+00:00
+music:
+  plays: 17
+  tracks: 17
+  artists: 17
+  streaks: []
+code:
+  commits: 2
+  sources:
+    mira: 1
+    github: 1
+now: []
