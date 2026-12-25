@@ -1,0 +1,52 @@
+date: 2026-12-25
+bakedAt: 2026-12-25T21:04:11.005Z
+gaming:
+  - title: osu!
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co8a4m.jpg
+    minutes: 31
+    plays: 17
+    supported: true
+    insights:
+      pp: "+0.02"
+      global rank: "#455,810 → #456,230 ↓420"
+      best: 71.45pp · 92.82% · carol of the circles [insane]
+      PBs: 1
+  - title: Library Of Ruina
+    minutes: 35.6
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co8z9s.jpg
+  - title: Mario Kart 8 Deluxe
+    minutes: 24.9
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co213p.jpg
+  - title: "Animal Crossing: New Horizons"
+    minutes: 21.8
+    played: 3
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co3wls.jpg
+  - title: Super Smash Bros. Ultimate
+    minutes: 19.6
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co2255.jpg
+  - title: "Tomodachi Life: Living the Dream"
+    minutes: 18.4
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/cobdqd.jpg
+watching: []
+podcasts: []
+anki: null
+music:
+  plays: 91
+  tracks: 86
+  artists: 77
+  streaks:
+    - kind: track
+      title: Sands of Amber
+      artist: Masayoshi Soken
+      count: 6
+      cover: ""
+code:
+  commits: 2
+  sources:
+    mira: 1
+    github: 1
+now: []
