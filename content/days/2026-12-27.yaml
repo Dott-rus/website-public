@@ -1,0 +1,31 @@
+date: 2026-12-27
+bakedAt: 2026-12-27T21:04:25.153Z
+gaming:
+  - title: osu!
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co8a4m.jpg
+    minutes: 19
+    plays: 11
+    supported: true
+    insights:
+      pp: "+0.02"
+      global rank: "#455,231 → #455,363 ↓132"
+      best: 71.40pp · 93.13% · Jingle Bells [Jingle Bass]
+      PBs: 1
+  - title: "Animal Crossing: New Horizons"
+    minutes: 50.5
+    played: 1
+    cover: https://images.igdb.com/igdb/image/upload/t_original/co3wls.jpg
+watching: []
+podcasts: []
+anki: null
+music:
+  plays: 6
+  tracks: 6
+  artists: 6
+  streaks: []
+code:
+  commits: 2
+  sources:
+    mira: 1
+    github: 1
+now: []
